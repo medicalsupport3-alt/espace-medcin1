@@ -1,0 +1,6 @@
+{
+  "name": "Assistant Médical IA",
+  "description": "Assistant de transcription et de génération de compte-rendus de consultation médicale.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
