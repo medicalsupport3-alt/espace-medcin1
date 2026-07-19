@@ -1058,12 +1058,6 @@ app.post("/api/login-doctor", async (req, res) => {
 
 // Integrate Vite Middleware
 async function initializeApp() {
-  // If running in a Serverless environment like Vercel, do not spin up the local server or Vite dev server here
-  if (process.env.VERCEL) {
-    console.log("Exécution sous environnement Serverless Vercel.");
-    return;
-  }
-
   if (process.env.NODE_ENV !== "production") {
     const vite = await createViteServer({
       server: { middlewareMode: true },
@@ -1086,5 +1080,3 @@ async function initializeApp() {
 initializeApp().catch((err) => {
   console.error("Échec du démarrage du serveur:", err);
 });
-
-export default app;
